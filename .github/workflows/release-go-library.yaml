@@ -1,7 +1,7 @@
 name: Release Go Library
 
 on:
-  - workflow_call
+  - workflow_call: {}
   - push:
       tags:
         - 'v*.*.*'
