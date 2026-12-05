@@ -1,10 +1,10 @@
 name: Release Go Library
 
 on:
-  - workflow_call: {}
-  - push:
-      tags:
-        - 'v*.*.*'
+  workflow_call: {}
+  push:
+    tags:
+      - 'v*.*.*'
 
 permissions:
   contents: write
