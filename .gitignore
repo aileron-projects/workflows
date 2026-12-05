@@ -1,0 +1,5 @@
+# Editor/IDE
+.idea/
+.vscode/
+.claude/
+.DS_Store
